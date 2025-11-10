@@ -2,12 +2,13 @@ import { Injectable } from '@angular/core';
 import { HttpClient, HttpHeaders } from '@angular/common/http';
 import { Observable } from 'rxjs';
 import { Pollution } from '../models/pollution.model';
+import { environment } from '../../environments/environment';
 
 @Injectable({
   providedIn: 'root'
 })
 export class PollutionService {
-  private apiUrl = 'http://localhost:3000/api/pollutions';
+  private apiUrl = `${environment.apiUrl}/pollutions`;
 
   httpOptions = {
     headers: new HttpHeaders({
