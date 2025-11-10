@@ -8,6 +8,7 @@ import { AppComponent } from './app.component';
 import { PollutionListComponent } from './components/pollution-list/pollution-list.component';
 import { PollutionFormComponent } from './components/pollution-form/pollution-form.component';
 import { UserListComponent } from './components/user-list/user-list.component';
+import { UserFormComponent } from './components/user-form/user-form.component';
 
 import { PollutionService } from './services/pollution.service';
 import { UserService } from './services/user.service';
@@ -18,7 +19,8 @@ const routes: Routes = [
   { path: 'pollutions', component: PollutionListComponent },
   { path: 'pollutions/new', component: PollutionFormComponent },
   { path: 'pollutions/edit/:id', component: PollutionFormComponent },
-  { path: 'users', component: UserListComponent }
+  { path: 'users', component: UserListComponent },
+  { path: 'users/new', component: UserFormComponent }
 ];
 
 @NgModule({
@@ -26,7 +28,8 @@ const routes: Routes = [
     AppComponent,
     PollutionListComponent,
     PollutionFormComponent,
-    UserListComponent
+    UserListComponent,
+    UserFormComponent
   ],
   imports: [
     BrowserModule,
